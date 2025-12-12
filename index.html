@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GreenScape — Grow at Home</title>
+  <meta name="description" content="GreenScape: grow food, save water, live greener. Landing page prototype with blog and product highlights." />
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="wrap">
+    <header style="display:flex;justify-content:space-between;align-items:center">
+      <div class="brand"><div class="logo">GS</div><div><strong>GreenScape</strong><div class="meta">Grow at home</div></div></div>
+      <nav style="display:flex;gap:12px;align-items:center"><a href="#features" class="meta">Features</a><a href="#blog" class="meta">Blog</a><a href="#products" class="meta">Products</a></nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <h1>Grow food, save water, live greener.</h1>
+        <p class="lead">Quick guides, seasonal tasks, and vetted eco-products to help you build a resilient home garden. Simple steps. Small impact.</p>
+        <div class="cta">
+          <button class="btn" id="start">Get started</button>
+          <button class="ghost" id="learn">Learn more</button>
+        </div>
+
+        <div id="features" class="features card">
+          <div class="feature"><strong>Personalized tips</strong><div class="meta">Short daily actions tailored to your season.</div></div>
+          <div class="feature"><strong>Plant care guides</strong><div class="meta">Watering, light, soil, troubleshooting.</div></div>
+          <div class="feature"><strong>Eco products</strong><div class="meta">Curated items that reduce waste.</div></div>
+        </div>
+      </div>
+
+      <aside>
+        <div class="card">
+          <strong>Quick start</strong>
+          <p class="meta" style="margin-top:8px">Answer three questions and get a 7-day plan to start your garden.</p>
+          <div style="margin-top:12px"><button id="quiz" class="btn">Start quiz</button></div>
+        </div>
+
+        <div class="card" style="margin-top:12px">
+          <strong>Newsletter</strong>
+          <p class="meta" style="margin-top:8px">Weekly tips, seasonal checklists.</p>
+          <div style="margin-top:10px;display:flex;gap:8px"><input id="email" placeholder="you@domain.com" style="flex:1;padding:8px;border-radius:8px;border:1px solid #e6f2ea" /><button id="subscribe" class="btn">Subscribe</button></div>
+        </div>
+      </aside>
+    </section>
+
+    <div class="grid-two">
+      <section>
+        <div class="card">
+          <strong>Latest from the blog</strong>
+          <div id="blog" class="blog-list" style="margin-top:12px"></div>
+        </div>
+
+        <div class="card" style="margin-top:12px">
+          <strong id="products">Eco-friendly products</strong>
+          <div class="products" id="products-grid"></div>
+        </div>
+      </section>
+
+      <aside>
+        <div class="card">
+          <strong>Top tips</strong>
+          <ol style="margin-top:8px;color:var(--muted)">
+            <li>Collect rainwater for watering.</li>
+            <li>Mulch to reduce watering frequency.</li>
+            <li>Use companion planting.</li>
+          </ol>
+        </div>
+
+        <div class="card" style="margin-top:12px">
+          <strong>Search</strong>
+          <input id="q" placeholder="Search posts or products" style="width:100%;margin-top:8px;padding:8px;border-radius:8px;border:1px solid #eef6ee" />
+        </div>
+      </aside>
+    </div>
+
+    <footer>
+      Simple prototype — drop this HTML into a file and open in a browser.
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
